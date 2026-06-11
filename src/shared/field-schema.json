@@ -1,0 +1,32 @@
+{
+  "dropdowns": [
+    "Data Mod",
+    "Game Mode",
+    "Map Style",
+    "Location",
+    "Map Size",
+    "AI Difficulty",
+    "Resources",
+    "Population",
+    "Game Speed",
+    "Reveal Map",
+    "Starting Age",
+    "Ending Age",
+    "Treaty Length",
+    "Victory"
+  ],
+  "checkboxes": [
+    "Lock Teams",
+    "Team Together",
+    "Team Positions",
+    "Shared Exploration",
+    "Lock Speed",
+    "Allow Cheats",
+    "Turbo Mode",
+    "Full Tech Tree",
+    "Empire Wars Mode",
+    "Sudden Death Mode",
+    "Regicide Mode",
+    "Record Game"
+  ]
+}

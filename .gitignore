@@ -1,0 +1,8 @@
+node_modules/
+dist/
+out/
+resources/tessdata/*.traineddata
+*.traineddata
+.DS_Store
+.claude/
+CLAUDE.md
